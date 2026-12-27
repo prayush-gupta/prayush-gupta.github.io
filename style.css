@@ -37,3 +37,10 @@ footer{justify-content:space-between;border-top:1px solid var(--line);margin:68p
 @media(max-width:900px){.github{display:none}.grid{grid-template-columns:1fr}.intro{width:62%}canvas{width:42%}.numbers div{padding:0 7%}}
 @media(max-width:730px){nav{gap:15px;font-size:14px;height:68px}header{padding:42px 0 0}.intro{width:auto}small{font-size:11px;letter-spacing:.8px}h1{font-size:12vw}.intro p{font-size:16px}canvas{position:static;width:100%;height:180px;display:block}.numbers,article{display:block}.numbers{padding:8px 0}.numbers div,.numbers div+div{padding:14px 0;border:0}strong{margin-bottom:3px}section{padding-top:56px}time{margin:6px 0 18px}footer{display:block}footer .links{margin-top:24px}.project h3{font-size:28px}}
 
+.career{padding:18px 0;border-top:1px solid var(--line)}
+.numbers{border-top:0;padding:4px 0 26px;grid-template-columns:1.28fr 1fr 1fr 1fr}
+.numbers div{padding:0 9%}.numbers div:last-child{padding-right:0}
+summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:15px}
+details{margin-top:15px;max-width:780px}
+@media(max-width:980px){.numbers{display:grid;grid-template-columns:1fr 1fr;gap:22px}.numbers div,.numbers div+div{padding:0;border:0}}
+@media(max-width:540px){.numbers{grid-template-columns:1fr}.numbers div{font-size:15px}}
