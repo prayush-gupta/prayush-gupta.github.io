@@ -12,3 +12,9 @@ button.hidden=false;
 button.onclick=()=>{preference=root.dataset.theme==='dark'?'light':'dark';try{localStorage.theme=preference}catch{}apply()};
 system.addEventListener('change',apply);
 apply();
+
+function showEstimate(){
+ if(location.hash==='#estimate') document.getElementById('estimate').open=true;
+}
+window.addEventListener('hashchange',showEstimate);
+showEstimate();
